@@ -30,7 +30,7 @@ Fantasy, action-advanture
 Вокруг естественный холмистый природный ландшафт: деревья, камни, земля, трава и прочие растения. В некоторых местах, стихийная энергия больше, поэтому там располагаются кристаллы. Направленная энергия от кристаллов к обелиску привлекает монстров и других созданий.
 
 ### Goblins
-Разумные создания, которые хотят расширить зону обитания. Обелиск подавляет их разум и здоровье, поэтому они пытаются его разрушить. Между человечеством и гоблинами на данной территории идёт постоянная вражда. В мире есть объекты, которые могут противостоять влиянию обелиска, но они редкие и очень дорогие. Лишь некоторые гоблины имеют такие объекты, что позволяет проникать на территорию под охранной обелиска и ломать механизм.
+Разумные создания, которые хотят расширить зону обитания. Обелиск подавляет их разум и здоровье, поэтому они пытаются его разрушить. Между человечеством и гоблинами на данной территории идёт постоянная вражда. В мире есть объекты, которые могут противостоять влиянию обелиска, но они редкие и очень дорогие. Лишь некоторые гоблины имеют такие объекты, что позволяет проникать на территорию под защитой обелиска и ломать механизм.
 
 ## 2.4 Story
 
@@ -47,11 +47,17 @@ Fantasy, action-advanture
 * взаимодействие с объектами в мире (обелиски, кристаллы, предметы для повышения\понижения характеристик)
 * сражения с монстрами
 * инвентарь
+* сетевая игра для двух игроков
 
 
 # 4. Concept art\Ref
-<div style="text-align: center;">
+<div>
 <img style="display: block; margin-left: auto; margin-right: auto;" src="https://github.com/etrehappy/ue_prj_a/blob/default/img_for_readme/consept_biom_forest.jpg" alt="biom" width="711" height="400" >
-<br><img src="https://github.com/etrehappy/ue_prj_a/blob/default/img_for_readme/consept_guard_post.jpg" alt="guard_post" width="640" height="400" style="display: block; margin-left: auto; margin-right: auto;">
-<br><img src="https://github.com/etrehappy/ue_prj_a/blob/default/img_for_readme/consept_obelisk.jpg" alt="obelisk" width="711" height="400" style="display: block; margin-left: auto; margin-right: auto;">
+
+<br><img style="display: block; margin-left: auto; margin-right: auto;" src="https://github.com/etrehappy/ue_prj_a/blob/default/img_for_readme/consept_guard_post.jpg" alt="guard_post" width="640" height="400" >
+
+<br><img style="display: block; margin-left: auto; margin-right: auto;" src="https://github.com/etrehappy/ue_prj_a/blob/default/img_for_readme/consept_obelisk.jpg" alt="obelisk" width="711" height="400" >
+
+<br><img style="display: block; margin-left: auto; margin-right: auto;" src="https://github.com/etrehappy/ue_prj_a/blob/default/img_for_readme/consept_goblins.jpg" alt="obelisk" width="711" height="400" >
+
 </div>
