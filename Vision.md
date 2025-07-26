@@ -41,7 +41,17 @@ Fantasy, action-advanture
 Охранный обелиск этой локации состоит из четырёх камней разных стихий, поэтому требует 4 кристалла. Один кристалл охраняется на территории Сторожевого поста. Три других расположены в разных местах карты. Игрок в свободном порядке зачищает точки и устанавливает кристаллы на место. После этого идёт к обелиску, чтобы прогнать гоблинов с территории. 
 
 
-# 3. Mechanics
+# 3. Key mechanics
+
+* взаимодействие с NPC
+* взаимодействие с объектами в мире (обелиски, кристаллы, предметы для повышения\понижения характеристик)
+* сражения с монстрами
+* инвентарь
 
 
 # 4. Concept art\Ref
+<div style="text-align: center;">
+<img src="https://github.com/etrehappy/ue_prj_a/blob/default/img_for_readme/consept_biom_forest.jpg" alt="biom" width="711" height="400" style="display: block; margin-left: auto; margin-right: auto;">
+<br><img src="https://github.com/etrehappy/ue_prj_a/blob/default/img_for_readme/consept_guard_post.jpg" alt="guard_post" width="640" height="400" style="display: block; margin-left: auto; margin-right: auto;">
+<br><img src="https://github.com/etrehappy/ue_prj_a/blob/default/img_for_readme/consept_obelisk.jpg" alt="obelisk" width="711" height="400" style="display: block; margin-left: auto; margin-right: auto;">
+</div>
