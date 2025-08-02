@@ -54,10 +54,10 @@ Fantasy, action-advanture
 <div>
 <img style="display: block; margin-left: auto; margin-right: auto;" src="https://github.com/etrehappy/ue_prj_a/blob/v_2/img_for_readme/biom.jpg" alt="biom" width="711" height="400" >
 
-<br><img style="display: block; margin-left: auto; margin-right: auto;" src="https://github.com/etrehappy/ue_prj_a/blob/v_2/img_for_readme/guard.jpg" alt="guard_post" width="640" height="400" >
+<br><img style="display: block; margin-left: auto; margin-right: auto;" src="https://github.com/etrehappy/ue_prj_a/blob/v_2/img_for_readme/guard_post.jpg" alt="guard_post" width="640" height="400" >
 
 <br><img style="display: block; margin-left: auto; margin-right: auto;" src="https://github.com/etrehappy/ue_prj_a/blob/v_2/img_for_readme/obelisk.jpg" alt="obelisk" width="711" height="400" >
 
-<br><img style="display: block; margin-left: auto; margin-right: auto;" src="https://github.com/etrehappy/ue_prj_a/blob/v_2/img_for_readme/goblins.jpg" alt="goblin" width="711" height="400" >
+<br><img style="display: block; margin-left: auto; margin-right: auto;" src="https://github.com/etrehappy/ue_prj_a/blob/v_2/img_for_readme/goblin.jpg" alt="goblin" width="711" height="400" >
 
 </div>
